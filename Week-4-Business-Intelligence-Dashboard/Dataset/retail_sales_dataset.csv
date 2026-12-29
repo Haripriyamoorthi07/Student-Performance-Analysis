@@ -1,0 +1,121 @@
+Order_ID,Order_Date,Customer_ID,Segment,Region,Category,Product,Quantity,Discount,Sales,Profit
+ORD-0001,2026-01-01,CUST-001,Consumer,North,Furniture,Chair,1,0.0,180.0,21.6
+ORD-0002,2026-02-02,CUST-002,Corporate,South,Furniture,Desk,3,0.05,912.0,132.24
+ORD-0003,2026-03-03,CUST-003,Home Office,East,Technology,Mouse,5,0.1,157.5,26.77
+ORD-0004,2026-04-04,CUST-004,Consumer,West,Technology,Printer,2,0.15,357.0,69.62
+ORD-0005,2026-05-05,CUST-005,Corporate,North,Office Supplies,Notebook,4,0.0,72.0,15.84
+ORD-0006,2026-06-06,CUST-006,Home Office,South,Office Supplies,Pen Set,1,0.05,11.4,1.37
+ORD-0007,2026-07-07,CUST-007,Consumer,East,Furniture,Chair,3,0.1,486.0,70.47
+ORD-0008,2026-08-08,CUST-008,Corporate,West,Furniture,Desk,5,0.15,1360.0,231.2
+ORD-0009,2026-09-09,CUST-009,Home Office,North,Technology,Mouse,2,0.0,70.0,13.65
+ORD-0010,2026-10-10,CUST-010,Consumer,South,Technology,Printer,4,0.05,798.0,175.56
+ORD-0011,2026-11-11,CUST-011,Corporate,East,Office Supplies,Notebook,1,0.1,16.2,1.94
+ORD-0012,2026-12-12,CUST-012,Home Office,West,Office Supplies,Pen Set,3,0.15,30.6,4.44
+ORD-0013,2026-01-13,CUST-013,Consumer,North,Furniture,Chair,5,0.0,900.0,153.0
+ORD-0014,2026-02-14,CUST-014,Corporate,South,Furniture,Desk,2,0.05,608.0,118.56
+ORD-0015,2026-03-15,CUST-015,Home Office,East,Technology,Mouse,4,0.1,126.0,27.72
+ORD-0016,2026-04-16,CUST-016,Consumer,West,Technology,Printer,1,0.15,178.5,21.42
+ORD-0017,2026-05-17,CUST-017,Corporate,North,Office Supplies,Notebook,3,0.0,54.0,7.83
+ORD-0018,2026-06-18,CUST-018,Home Office,South,Office Supplies,Pen Set,5,0.05,57.0,9.69
+ORD-0019,2026-07-19,CUST-019,Consumer,East,Furniture,Chair,2,0.1,324.0,63.18
+ORD-0020,2026-08-20,CUST-020,Corporate,West,Furniture,Desk,4,0.15,1088.0,239.36
+ORD-0021,2026-09-21,CUST-021,Home Office,North,Technology,Mouse,1,0.0,35.0,4.2
+ORD-0022,2026-10-22,CUST-022,Consumer,South,Technology,Printer,3,0.05,598.5,86.78
+ORD-0023,2026-11-23,CUST-023,Corporate,East,Office Supplies,Notebook,5,0.1,81.0,13.77
+ORD-0024,2026-12-24,CUST-024,Home Office,West,Office Supplies,Pen Set,2,0.15,20.4,3.98
+ORD-0025,2026-01-25,CUST-025,Consumer,North,Furniture,Chair,4,0.0,720.0,158.4
+ORD-0026,2026-02-26,CUST-026,Corporate,South,Furniture,Desk,1,0.05,304.0,36.48
+ORD-0027,2026-03-27,CUST-027,Home Office,East,Technology,Mouse,3,0.1,94.5,13.7
+ORD-0028,2026-04-01,CUST-028,Consumer,West,Technology,Printer,5,0.15,892.5,151.72
+ORD-0029,2026-05-02,CUST-029,Corporate,North,Office Supplies,Notebook,2,0.0,36.0,7.02
+ORD-0030,2026-06-03,CUST-030,Home Office,South,Office Supplies,Pen Set,4,0.05,45.6,10.03
+ORD-0031,2026-07-04,CUST-031,Consumer,East,Furniture,Chair,1,0.1,162.0,19.44
+ORD-0032,2026-08-05,CUST-032,Corporate,West,Furniture,Desk,3,0.15,816.0,118.32
+ORD-0033,2026-09-06,CUST-033,Home Office,North,Technology,Mouse,5,0.0,175.0,29.75
+ORD-0034,2026-10-07,CUST-034,Consumer,South,Technology,Printer,2,0.05,399.0,77.81
+ORD-0035,2026-11-08,CUST-035,Corporate,East,Office Supplies,Notebook,4,0.1,64.8,14.26
+ORD-0036,2026-12-09,CUST-036,Home Office,West,Office Supplies,Pen Set,1,0.15,10.2,1.22
+ORD-0037,2026-01-10,CUST-037,Consumer,North,Furniture,Chair,3,0.0,540.0,78.3
+ORD-0038,2026-02-11,CUST-038,Corporate,South,Furniture,Desk,5,0.05,1520.0,258.4
+ORD-0039,2026-03-12,CUST-039,Home Office,East,Technology,Mouse,2,0.1,63.0,12.29
+ORD-0040,2026-04-13,CUST-040,Consumer,West,Technology,Printer,4,0.15,714.0,157.08
+ORD-0041,2026-05-14,CUST-001,Corporate,North,Office Supplies,Notebook,1,0.0,18.0,2.16
+ORD-0042,2026-06-15,CUST-002,Home Office,South,Office Supplies,Pen Set,3,0.05,34.2,4.96
+ORD-0043,2026-07-16,CUST-003,Consumer,East,Furniture,Chair,5,0.1,810.0,137.7
+ORD-0044,2026-08-17,CUST-004,Corporate,West,Furniture,Desk,2,0.15,544.0,106.08
+ORD-0045,2026-09-18,CUST-005,Home Office,North,Technology,Mouse,4,0.0,140.0,30.8
+ORD-0046,2026-10-19,CUST-006,Consumer,South,Technology,Printer,1,0.05,199.5,23.94
+ORD-0047,2026-11-20,CUST-007,Corporate,East,Office Supplies,Notebook,3,0.1,48.6,7.05
+ORD-0048,2026-12-21,CUST-008,Home Office,West,Office Supplies,Pen Set,5,0.15,51.0,8.67
+ORD-0049,2026-01-22,CUST-009,Consumer,North,Furniture,Chair,2,0.0,360.0,70.2
+ORD-0050,2026-02-23,CUST-010,Corporate,South,Furniture,Desk,4,0.05,1216.0,267.52
+ORD-0051,2026-03-24,CUST-011,Home Office,East,Technology,Mouse,1,0.1,31.5,3.78
+ORD-0052,2026-04-25,CUST-012,Consumer,West,Technology,Printer,3,0.15,535.5,77.65
+ORD-0053,2026-05-26,CUST-013,Corporate,North,Office Supplies,Notebook,5,0.0,90.0,15.3
+ORD-0054,2026-06-27,CUST-014,Home Office,South,Office Supplies,Pen Set,2,0.05,22.8,4.45
+ORD-0055,2026-07-01,CUST-015,Consumer,East,Furniture,Chair,4,0.1,648.0,142.56
+ORD-0056,2026-08-02,CUST-016,Corporate,West,Furniture,Desk,1,0.15,272.0,32.64
+ORD-0057,2026-09-03,CUST-017,Home Office,North,Technology,Mouse,3,0.0,105.0,15.22
+ORD-0058,2026-10-04,CUST-018,Consumer,South,Technology,Printer,5,0.05,997.5,169.57
+ORD-0059,2026-11-05,CUST-019,Corporate,East,Office Supplies,Notebook,2,0.1,32.4,6.32
+ORD-0060,2026-12-06,CUST-020,Home Office,West,Office Supplies,Pen Set,4,0.15,40.8,8.98
+ORD-0061,2026-01-07,CUST-021,Consumer,North,Furniture,Chair,1,0.0,180.0,21.6
+ORD-0062,2026-02-08,CUST-022,Corporate,South,Furniture,Desk,3,0.05,912.0,132.24
+ORD-0063,2026-03-09,CUST-023,Home Office,East,Technology,Mouse,5,0.1,157.5,26.77
+ORD-0064,2026-04-10,CUST-024,Consumer,West,Technology,Printer,2,0.15,357.0,69.62
+ORD-0065,2026-05-11,CUST-025,Corporate,North,Office Supplies,Notebook,4,0.0,72.0,15.84
+ORD-0066,2026-06-12,CUST-026,Home Office,South,Office Supplies,Pen Set,1,0.05,11.4,1.37
+ORD-0067,2026-07-13,CUST-027,Consumer,East,Furniture,Chair,3,0.1,486.0,70.47
+ORD-0068,2026-08-14,CUST-028,Corporate,West,Furniture,Desk,5,0.15,1360.0,231.2
+ORD-0069,2026-09-15,CUST-029,Home Office,North,Technology,Mouse,2,0.0,70.0,13.65
+ORD-0070,2026-10-16,CUST-030,Consumer,South,Technology,Printer,4,0.05,798.0,175.56
+ORD-0071,2026-11-17,CUST-031,Corporate,East,Office Supplies,Notebook,1,0.1,16.2,1.94
+ORD-0072,2026-12-18,CUST-032,Home Office,West,Office Supplies,Pen Set,3,0.15,30.6,4.44
+ORD-0073,2026-01-19,CUST-033,Consumer,North,Furniture,Chair,5,0.0,900.0,153.0
+ORD-0074,2026-02-20,CUST-034,Corporate,South,Furniture,Desk,2,0.05,608.0,118.56
+ORD-0075,2026-03-21,CUST-035,Home Office,East,Technology,Mouse,4,0.1,126.0,27.72
+ORD-0076,2026-04-22,CUST-036,Consumer,West,Technology,Printer,1,0.15,178.5,21.42
+ORD-0077,2026-05-23,CUST-037,Corporate,North,Office Supplies,Notebook,3,0.0,54.0,7.83
+ORD-0078,2026-06-24,CUST-038,Home Office,South,Office Supplies,Pen Set,5,0.05,57.0,9.69
+ORD-0079,2026-07-25,CUST-039,Consumer,East,Furniture,Chair,2,0.1,324.0,63.18
+ORD-0080,2026-08-26,CUST-040,Corporate,West,Furniture,Desk,4,0.15,1088.0,239.36
+ORD-0081,2026-09-27,CUST-001,Home Office,North,Technology,Mouse,1,0.0,35.0,4.2
+ORD-0082,2026-10-01,CUST-002,Consumer,South,Technology,Printer,3,0.05,598.5,86.78
+ORD-0083,2026-11-02,CUST-003,Corporate,East,Office Supplies,Notebook,5,0.1,81.0,13.77
+ORD-0084,2026-12-03,CUST-004,Home Office,West,Office Supplies,Pen Set,2,0.15,20.4,3.98
+ORD-0085,2026-01-04,CUST-005,Consumer,North,Furniture,Chair,4,0.0,720.0,158.4
+ORD-0086,2026-02-05,CUST-006,Corporate,South,Furniture,Desk,1,0.05,304.0,36.48
+ORD-0087,2026-03-06,CUST-007,Home Office,East,Technology,Mouse,3,0.1,94.5,13.7
+ORD-0088,2026-04-07,CUST-008,Consumer,West,Technology,Printer,5,0.15,892.5,151.72
+ORD-0089,2026-05-08,CUST-009,Corporate,North,Office Supplies,Notebook,2,0.0,36.0,7.02
+ORD-0090,2026-06-09,CUST-010,Home Office,South,Office Supplies,Pen Set,4,0.05,45.6,10.03
+ORD-0091,2026-07-10,CUST-011,Consumer,East,Furniture,Chair,1,0.1,162.0,19.44
+ORD-0092,2026-08-11,CUST-012,Corporate,West,Furniture,Desk,3,0.15,816.0,118.32
+ORD-0093,2026-09-12,CUST-013,Home Office,North,Technology,Mouse,5,0.0,175.0,29.75
+ORD-0094,2026-10-13,CUST-014,Consumer,South,Technology,Printer,2,0.05,399.0,77.81
+ORD-0095,2026-11-14,CUST-015,Corporate,East,Office Supplies,Notebook,4,0.1,64.8,14.26
+ORD-0096,2026-12-15,CUST-016,Home Office,West,Office Supplies,Pen Set,1,0.15,10.2,1.22
+ORD-0097,2026-01-16,CUST-017,Consumer,North,Furniture,Chair,3,0.0,540.0,78.3
+ORD-0098,2026-02-17,CUST-018,Corporate,South,Furniture,Desk,5,0.05,1520.0,258.4
+ORD-0099,2026-03-18,CUST-019,Home Office,East,Technology,Mouse,2,0.1,63.0,12.29
+ORD-0100,2026-04-19,CUST-020,Consumer,West,Technology,Printer,4,0.15,714.0,157.08
+ORD-0101,2026-05-20,CUST-021,Corporate,North,Office Supplies,Notebook,1,0.0,18.0,2.16
+ORD-0102,2026-06-21,CUST-022,Home Office,South,Office Supplies,Pen Set,3,0.05,34.2,4.96
+ORD-0103,2026-07-22,CUST-023,Consumer,East,Furniture,Chair,5,0.1,810.0,137.7
+ORD-0104,2026-08-23,CUST-024,Corporate,West,Furniture,Desk,2,0.15,544.0,106.08
+ORD-0105,2026-09-24,CUST-025,Home Office,North,Technology,Mouse,4,0.0,140.0,30.8
+ORD-0106,2026-10-25,CUST-026,Consumer,South,Technology,Printer,1,0.05,199.5,23.94
+ORD-0107,2026-11-26,CUST-027,Corporate,East,Office Supplies,Notebook,3,0.1,48.6,7.05
+ORD-0108,2026-12-27,CUST-028,Home Office,West,Office Supplies,Pen Set,5,0.15,51.0,8.67
+ORD-0109,2026-01-01,CUST-029,Consumer,North,Furniture,Chair,2,0.0,360.0,70.2
+ORD-0110,2026-02-02,CUST-030,Corporate,South,Furniture,Desk,4,0.05,1216.0,267.52
+ORD-0111,2026-03-03,CUST-031,Home Office,East,Technology,Mouse,1,0.1,31.5,3.78
+ORD-0112,2026-04-04,CUST-032,Consumer,West,Technology,Printer,3,0.15,535.5,77.65
+ORD-0113,2026-05-05,CUST-033,Corporate,North,Office Supplies,Notebook,5,0.0,90.0,15.3
+ORD-0114,2026-06-06,CUST-034,Home Office,South,Office Supplies,Pen Set,2,0.05,22.8,4.45
+ORD-0115,2026-07-07,CUST-035,Consumer,East,Furniture,Chair,4,0.1,648.0,142.56
+ORD-0116,2026-08-08,CUST-036,Corporate,West,Furniture,Desk,1,0.15,272.0,32.64
+ORD-0117,2026-09-09,CUST-037,Home Office,North,Technology,Mouse,3,0.0,105.0,15.22
+ORD-0118,2026-10-10,CUST-038,Consumer,South,Technology,Printer,5,0.05,997.5,169.57
+ORD-0119,2026-11-11,CUST-039,Corporate,East,Office Supplies,Notebook,2,0.1,32.4,6.32
+ORD-0120,2026-12-12,CUST-040,Home Office,West,Office Supplies,Pen Set,4,0.15,40.8,8.98
